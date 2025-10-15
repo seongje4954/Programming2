@@ -18,7 +18,16 @@
     <ClCompile Include="Assignment01.c">
       <Filter>소스 파일</Filter>
     </ClCompile>
-    <ClCompile Include="Assignmnet02.c">
+    <ClCompile Include="Assignment03.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Assignment05.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Assignment06.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Assignment12.c">
       <Filter>소스 파일</Filter>
     </ClCompile>
   </ItemGroup>
